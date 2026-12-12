@@ -5,8 +5,8 @@
     "url": "https://fontsource.org",
     "api_endpoint": "https://api.fontsource.org/v1/fonts?type=other",
     "version": "1.0",
-    "last_updated": "2026-12-11T19:31:30.107198Z",
-    "total_fonts": 190
+    "last_updated": "2026-12-12T18:10:51.653643Z",
+    "total_fonts": 214
   },
   "fonts": {
     "0xproto": {
@@ -1765,6 +1765,119 @@
           ],
           "files": {
             "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/cantique@5.2.2/latin-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "charis": {
+      "name": "Charis",
+      "family": "Charis",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Serif"
+      ],
+      "tags": [
+        "serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2025-06-02",
+      "metadata_url": "https://fontsource.org/fonts/charis",
+      "source_url": "https://fontsource.org/fonts/charis",
+      "variants": [
+        {
+          "name": "Charis Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/charis@5.2.1/latin-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Charis Regular Italic · latin",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/charis@5.2.1/latin-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Charis Medium · latin",
+          "weight": 500,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/charis@5.2.1/latin-500-normal.ttf"
+          }
+        },
+        {
+          "name": "Charis Medium Italic · latin",
+          "weight": 500,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/charis@5.2.1/latin-500-italic.ttf"
+          }
+        },
+        {
+          "name": "Charis Semi Bold · latin",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/charis@5.2.1/latin-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Charis Semi Bold Italic · latin",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/charis@5.2.1/latin-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Charis Bold · latin",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/charis@5.2.1/latin-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Charis Bold Italic · latin",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/charis@5.2.1/latin-700-italic.ttf"
           }
         }
       ],
@@ -3587,6 +3700,42 @@
       "languages": [],
       "sample_text": "The quick brown fox jumps over the lazy dog"
     },
+    "doulos-sil": {
+      "name": "Doulos SIL",
+      "family": "Doulos SIL",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Serif"
+      ],
+      "tags": [
+        "serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2025-06-02",
+      "metadata_url": "https://fontsource.org/fonts/doulos-sil",
+      "source_url": "https://fontsource.org/fonts/doulos-sil",
+      "variants": [
+        {
+          "name": "Doulos SIL Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/doulos-sil@5.2.1/latin-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
     "dseg-weather": {
       "name": "DSEG Weather",
       "family": "DSEG Weather",
@@ -4507,6 +4656,75 @@
           ],
           "files": {
             "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/eudoxus-sans@5.2.2/latin-800-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "fantasque-sans-mono": {
+      "name": "Fantasque Sans Mono",
+      "family": "Fantasque Sans Mono",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Monospace"
+      ],
+      "tags": [
+        "monospace"
+      ],
+      "popularity": 50,
+      "last_modified": "2019-11-16",
+      "metadata_url": "https://fontsource.org/fonts/fantasque-sans-mono",
+      "source_url": "https://fontsource.org/fonts/fantasque-sans-mono",
+      "variants": [
+        {
+          "name": "Fantasque Sans Mono Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/fantasque-sans-mono@5.2.1/latin-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Fantasque Sans Mono Regular Italic · latin",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/fantasque-sans-mono@5.2.1/latin-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Fantasque Sans Mono Bold · latin",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/fantasque-sans-mono@5.2.1/latin-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Fantasque Sans Mono Bold Italic · latin",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/fantasque-sans-mono@5.2.1/latin-700-italic.ttf"
           }
         }
       ],
@@ -5709,6 +5927,269 @@
       "languages": [],
       "sample_text": "The quick brown fox jumps over the lazy dog"
     },
+    "galmuri-mono11": {
+      "name": "GalmuriMono11",
+      "family": "GalmuriMono11",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Monospace"
+      ],
+      "tags": [
+        "monospace"
+      ],
+      "popularity": 50,
+      "last_modified": "2026-07-12",
+      "metadata_url": "https://fontsource.org/fonts/galmuri-mono11",
+      "source_url": "https://fontsource.org/fonts/galmuri-mono11",
+      "variants": [
+        {
+          "name": "GalmuriMono11 Regular · korean",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "korean"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/galmuri-mono11@5.2.1/korean-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "galmuri-mono7": {
+      "name": "GalmuriMono7",
+      "family": "GalmuriMono7",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Monospace"
+      ],
+      "tags": [
+        "monospace"
+      ],
+      "popularity": 50,
+      "last_modified": "2026-07-12",
+      "metadata_url": "https://fontsource.org/fonts/galmuri-mono7",
+      "source_url": "https://fontsource.org/fonts/galmuri-mono7",
+      "variants": [
+        {
+          "name": "GalmuriMono7 Regular · korean",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "korean"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/galmuri-mono7@5.2.1/korean-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "galmuri-mono9": {
+      "name": "GalmuriMono9",
+      "family": "GalmuriMono9",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Monospace"
+      ],
+      "tags": [
+        "monospace"
+      ],
+      "popularity": 50,
+      "last_modified": "2026-07-12",
+      "metadata_url": "https://fontsource.org/fonts/galmuri-mono9",
+      "source_url": "https://fontsource.org/fonts/galmuri-mono9",
+      "variants": [
+        {
+          "name": "GalmuriMono9 Regular · korean",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "korean"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/galmuri-mono9@5.2.1/korean-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "galmuri11": {
+      "name": "Galmuri11",
+      "family": "Galmuri11",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Display"
+      ],
+      "tags": [
+        "display"
+      ],
+      "popularity": 50,
+      "last_modified": "2026-07-12",
+      "metadata_url": "https://fontsource.org/fonts/galmuri11",
+      "source_url": "https://fontsource.org/fonts/galmuri11",
+      "variants": [
+        {
+          "name": "Galmuri11 Regular · korean",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "korean"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/galmuri11@5.2.1/korean-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Galmuri11 Bold · korean",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "korean"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/galmuri11@5.2.1/korean-700-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "galmuri14": {
+      "name": "Galmuri14",
+      "family": "Galmuri14",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Display"
+      ],
+      "tags": [
+        "display"
+      ],
+      "popularity": 50,
+      "last_modified": "2026-07-12",
+      "metadata_url": "https://fontsource.org/fonts/galmuri14",
+      "source_url": "https://fontsource.org/fonts/galmuri14",
+      "variants": [
+        {
+          "name": "Galmuri14 Regular · korean",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "korean"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/galmuri14@5.2.1/korean-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "galmuri7": {
+      "name": "Galmuri7",
+      "family": "Galmuri7",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Display"
+      ],
+      "tags": [
+        "display"
+      ],
+      "popularity": 50,
+      "last_modified": "2026-07-12",
+      "metadata_url": "https://fontsource.org/fonts/galmuri7",
+      "source_url": "https://fontsource.org/fonts/galmuri7",
+      "variants": [
+        {
+          "name": "Galmuri7 Regular · korean",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "korean"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/galmuri7@5.2.1/korean-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "galmuri9": {
+      "name": "Galmuri9",
+      "family": "Galmuri9",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Display"
+      ],
+      "tags": [
+        "display"
+      ],
+      "popularity": 50,
+      "last_modified": "2026-07-12",
+      "metadata_url": "https://fontsource.org/fonts/galmuri9",
+      "source_url": "https://fontsource.org/fonts/galmuri9",
+      "variants": [
+        {
+          "name": "Galmuri9 Regular · korean",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "korean"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/galmuri9@5.2.1/korean-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
     "garamontio": {
       "name": "Garamontio",
       "family": "Garamontio",
@@ -6099,6 +6580,254 @@
           ],
           "files": {
             "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/genjyuu-gothic@5.3.1/latin-900-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "gentium": {
+      "name": "Gentium",
+      "family": "Gentium",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Serif"
+      ],
+      "tags": [
+        "serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2025-06-02",
+      "metadata_url": "https://fontsource.org/fonts/gentium",
+      "source_url": "https://fontsource.org/fonts/gentium",
+      "variants": [
+        {
+          "name": "Gentium Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium@5.2.1/latin-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Gentium Regular Italic · latin",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium@5.2.1/latin-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Gentium Medium · latin",
+          "weight": 500,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium@5.2.1/latin-500-normal.ttf"
+          }
+        },
+        {
+          "name": "Gentium Medium Italic · latin",
+          "weight": 500,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium@5.2.1/latin-500-italic.ttf"
+          }
+        },
+        {
+          "name": "Gentium Semi Bold · latin",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium@5.2.1/latin-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Gentium Semi Bold Italic · latin",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium@5.2.1/latin-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Gentium Bold · latin",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium@5.2.1/latin-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Gentium Bold Italic · latin",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium@5.2.1/latin-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Gentium Extra Bold · latin",
+          "weight": 800,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium@5.2.1/latin-800-normal.ttf"
+          }
+        },
+        {
+          "name": "Gentium Extra Bold Italic · latin",
+          "weight": 800,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium@5.2.1/latin-800-italic.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "gentium-book": {
+      "name": "Gentium Book",
+      "family": "Gentium Book",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Serif"
+      ],
+      "tags": [
+        "serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2025-06-02",
+      "metadata_url": "https://fontsource.org/fonts/gentium-book",
+      "source_url": "https://fontsource.org/fonts/gentium-book",
+      "variants": [
+        {
+          "name": "Gentium Book Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book@5.2.1/latin-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Gentium Book Regular Italic · latin",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book@5.2.1/latin-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Gentium Book Medium · latin",
+          "weight": 500,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book@5.2.1/latin-500-normal.ttf"
+          }
+        },
+        {
+          "name": "Gentium Book Medium Italic · latin",
+          "weight": 500,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book@5.2.1/latin-500-italic.ttf"
+          }
+        },
+        {
+          "name": "Gentium Book Semi Bold · latin",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book@5.2.1/latin-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Gentium Book Semi Bold Italic · latin",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book@5.2.1/latin-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Gentium Book Bold · latin",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book@5.2.1/latin-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Gentium Book Bold Italic · latin",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book@5.2.1/latin-700-italic.ttf"
           }
         }
       ],
@@ -6581,6 +7310,185 @@
           ],
           "files": {
             "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gulax@5.2.2/latin-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "hasklig": {
+      "name": "Hasklig",
+      "family": "Hasklig",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Monospace"
+      ],
+      "tags": [
+        "monospace"
+      ],
+      "popularity": 50,
+      "last_modified": "2020-12-22",
+      "metadata_url": "https://fontsource.org/fonts/hasklig",
+      "source_url": "https://fontsource.org/fonts/hasklig",
+      "variants": [
+        {
+          "name": "Hasklig Extra Light · latin",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/hasklig@5.2.1/latin-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Hasklig Extra Light Italic · latin",
+          "weight": 200,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/hasklig@5.2.1/latin-200-italic.ttf"
+          }
+        },
+        {
+          "name": "Hasklig Light · latin",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/hasklig@5.2.1/latin-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Hasklig Light Italic · latin",
+          "weight": 300,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/hasklig@5.2.1/latin-300-italic.ttf"
+          }
+        },
+        {
+          "name": "Hasklig Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/hasklig@5.2.1/latin-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Hasklig Regular Italic · latin",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/hasklig@5.2.1/latin-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Hasklig Medium · latin",
+          "weight": 500,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/hasklig@5.2.1/latin-500-normal.ttf"
+          }
+        },
+        {
+          "name": "Hasklig Medium Italic · latin",
+          "weight": 500,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/hasklig@5.2.1/latin-500-italic.ttf"
+          }
+        },
+        {
+          "name": "Hasklig Semi Bold · latin",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/hasklig@5.2.1/latin-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Hasklig Semi Bold Italic · latin",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/hasklig@5.2.1/latin-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Hasklig Bold · latin",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/hasklig@5.2.1/latin-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Hasklig Bold Italic · latin",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/hasklig@5.2.1/latin-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Hasklig Black · latin",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/hasklig@5.2.1/latin-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Hasklig Black Italic · latin",
+          "weight": 900,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/hasklig@5.2.1/latin-900-italic.ttf"
           }
         }
       ],
@@ -8153,6 +9061,229 @@
       "languages": [],
       "sample_text": "The quick brown fox jumps over the lazy dog"
     },
+    "ioskeley-mono": {
+      "name": "Ioskeley Mono",
+      "family": "Ioskeley Mono",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Monospace"
+      ],
+      "tags": [
+        "monospace"
+      ],
+      "popularity": 50,
+      "last_modified": "2026-10-21",
+      "metadata_url": "https://fontsource.org/fonts/ioskeley-mono",
+      "source_url": "https://fontsource.org/fonts/ioskeley-mono",
+      "variants": [
+        {
+          "name": "Ioskeley Mono Thin · latin",
+          "weight": 100,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-100-normal.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Thin Italic · latin",
+          "weight": 100,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-100-italic.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Extra Light · latin",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Extra Light Italic · latin",
+          "weight": 200,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-200-italic.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Light · latin",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Light Italic · latin",
+          "weight": 300,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-300-italic.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Regular Italic · latin",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Medium · latin",
+          "weight": 500,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-500-normal.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Medium Italic · latin",
+          "weight": 500,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-500-italic.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Semi Bold · latin",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Semi Bold Italic · latin",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Bold · latin",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Bold Italic · latin",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Extra Bold · latin",
+          "weight": 800,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-800-normal.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Extra Bold Italic · latin",
+          "weight": 800,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-800-italic.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Black · latin",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Ioskeley Mono Black Italic · latin",
+          "weight": 900,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ioskeley-mono@5.2.1/latin-900-italic.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
     "juliamono": {
       "name": "JuliaMono",
       "family": "JuliaMono",
@@ -8860,6 +9991,249 @@
           ],
           "files": {
             "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/libron@5.2.2/latin-700-italic.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "line-seed-sans": {
+      "name": "LINE Seed Sans",
+      "family": "LINE Seed Sans",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Sans Serif"
+      ],
+      "tags": [
+        "sans-serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2023-09-07",
+      "metadata_url": "https://fontsource.org/fonts/line-seed-sans",
+      "source_url": "https://fontsource.org/fonts/line-seed-sans",
+      "variants": [
+        {
+          "name": "LINE Seed Sans Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/line-seed-sans@5.2.1/latin-400-normal.ttf"
+          }
+        },
+        {
+          "name": "LINE Seed Sans Bold · latin",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/line-seed-sans@5.2.1/latin-700-normal.ttf"
+          }
+        },
+        {
+          "name": "LINE Seed Sans Extra Bold · latin",
+          "weight": 800,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/line-seed-sans@5.2.1/latin-800-normal.ttf"
+          }
+        },
+        {
+          "name": "LINE Seed Sans Black · latin",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/line-seed-sans@5.2.1/latin-900-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "line-seed-sans-kr": {
+      "name": "LINE Seed Sans KR",
+      "family": "LINE Seed Sans KR",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Sans Serif"
+      ],
+      "tags": [
+        "sans-serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2023-08-23",
+      "metadata_url": "https://fontsource.org/fonts/line-seed-sans-kr",
+      "source_url": "https://fontsource.org/fonts/line-seed-sans-kr",
+      "variants": [
+        {
+          "name": "LINE Seed Sans KR Regular · korean",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "korean"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/line-seed-sans-kr@5.2.1/korean-400-normal.ttf"
+          }
+        },
+        {
+          "name": "LINE Seed Sans KR Bold · korean",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "korean"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/line-seed-sans-kr@5.2.1/korean-700-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "line-seed-sans-th": {
+      "name": "LINE Seed Sans TH",
+      "family": "LINE Seed Sans TH",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Sans Serif"
+      ],
+      "tags": [
+        "sans-serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2023-09-10",
+      "metadata_url": "https://fontsource.org/fonts/line-seed-sans-th",
+      "source_url": "https://fontsource.org/fonts/line-seed-sans-th",
+      "variants": [
+        {
+          "name": "LINE Seed Sans TH Regular · thai",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "thai"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/line-seed-sans-th@5.2.1/thai-400-normal.ttf"
+          }
+        },
+        {
+          "name": "LINE Seed Sans TH Bold · thai",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "thai"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/line-seed-sans-th@5.2.1/thai-700-normal.ttf"
+          }
+        },
+        {
+          "name": "LINE Seed Sans TH Extra Bold · thai",
+          "weight": 800,
+          "style": "normal",
+          "subsets": [
+            "thai"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/line-seed-sans-th@5.2.1/thai-800-normal.ttf"
+          }
+        },
+        {
+          "name": "LINE Seed Sans TH Black · thai",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "thai"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/line-seed-sans-th@5.2.1/thai-900-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "line-seed-tw": {
+      "name": "LINE Seed TW",
+      "family": "LINE Seed TW",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Sans Serif"
+      ],
+      "tags": [
+        "sans-serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2025-04-08",
+      "metadata_url": "https://fontsource.org/fonts/line-seed-tw",
+      "source_url": "https://fontsource.org/fonts/line-seed-tw",
+      "variants": [
+        {
+          "name": "LINE Seed TW Regular · chinese-traditional",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "chinese-traditional"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/line-seed-tw@5.2.1/chinese-traditional-400-normal.ttf"
+          }
+        },
+        {
+          "name": "LINE Seed TW Bold · chinese-traditional",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "chinese-traditional"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/line-seed-tw@5.2.1/chinese-traditional-700-normal.ttf"
+          }
+        },
+        {
+          "name": "LINE Seed TW Extra Bold · chinese-traditional",
+          "weight": 800,
+          "style": "normal",
+          "subsets": [
+            "chinese-traditional"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/line-seed-tw@5.2.1/chinese-traditional-800-normal.ttf"
           }
         }
       ],
@@ -9596,6 +10970,42 @@
           ],
           "files": {
             "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/minipax@5.2.2/latin-700-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "miracode": {
+      "name": "Miracode",
+      "family": "Miracode",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Monospace"
+      ],
+      "tags": [
+        "monospace"
+      ],
+      "popularity": 50,
+      "last_modified": "2024-02-09",
+      "metadata_url": "https://fontsource.org/fonts/miracode",
+      "source_url": "https://fontsource.org/fonts/miracode",
+      "variants": [
+        {
+          "name": "Miracode Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/miracode@5.2.1/latin-400-normal.ttf"
           }
         }
       ],
@@ -10727,11 +12137,11 @@
     "monostain": {
       "name": "Monostain",
       "family": "Monostain",
-      "license": "CC0-1.0",
-      "license_url": "https://opensource.org/licenses/CC0-1.0",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "5.3.2",
+      "version": "5.3.3",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -10740,7 +12150,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-11-07",
+      "last_modified": "2026-12-07",
       "metadata_url": "https://fontsource.org/fonts/monostain",
       "source_url": "https://fontsource.org/fonts/monostain",
       "variants": [
@@ -10752,7 +12162,7 @@
             "latin"
           ],
           "files": {
-            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/monostain@5.3.2/latin-400-normal.ttf"
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/monostain@5.3.3/latin-400-normal.ttf"
           }
         },
         {
@@ -10763,7 +12173,7 @@
             "latin"
           ],
           "files": {
-            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/monostain@5.3.2/latin-400-italic.ttf"
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/monostain@5.3.3/latin-400-italic.ttf"
           }
         },
         {
@@ -10774,7 +12184,7 @@
             "latin"
           ],
           "files": {
-            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/monostain@5.3.2/latin-700-normal.ttf"
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/monostain@5.3.3/latin-700-normal.ttf"
           }
         },
         {
@@ -10785,7 +12195,7 @@
             "latin"
           ],
           "files": {
-            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/monostain@5.3.2/latin-700-italic.ttf"
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/monostain@5.3.3/latin-700-italic.ttf"
           }
         }
       ],
@@ -12233,6 +13643,185 @@
           ],
           "files": {
             "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/ostrich-sans@5.3.1/latin-900-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "overused-grotesk": {
+      "name": "Overused Grotesk",
+      "family": "Overused Grotesk",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Sans Serif"
+      ],
+      "tags": [
+        "sans-serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2023-09-28",
+      "metadata_url": "https://fontsource.org/fonts/overused-grotesk",
+      "source_url": "https://fontsource.org/fonts/overused-grotesk",
+      "variants": [
+        {
+          "name": "Overused Grotesk Light · latin",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/overused-grotesk@5.2.1/latin-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Overused Grotesk Light Italic · latin",
+          "weight": 300,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/overused-grotesk@5.2.1/latin-300-italic.ttf"
+          }
+        },
+        {
+          "name": "Overused Grotesk Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/overused-grotesk@5.2.1/latin-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Overused Grotesk Regular Italic · latin",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/overused-grotesk@5.2.1/latin-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Overused Grotesk Medium · latin",
+          "weight": 500,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/overused-grotesk@5.2.1/latin-500-normal.ttf"
+          }
+        },
+        {
+          "name": "Overused Grotesk Medium Italic · latin",
+          "weight": 500,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/overused-grotesk@5.2.1/latin-500-italic.ttf"
+          }
+        },
+        {
+          "name": "Overused Grotesk Semi Bold · latin",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/overused-grotesk@5.2.1/latin-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Overused Grotesk Semi Bold Italic · latin",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/overused-grotesk@5.2.1/latin-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Overused Grotesk Bold · latin",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/overused-grotesk@5.2.1/latin-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Overused Grotesk Bold Italic · latin",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/overused-grotesk@5.2.1/latin-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Overused Grotesk Extra Bold · latin",
+          "weight": 800,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/overused-grotesk@5.2.1/latin-800-normal.ttf"
+          }
+        },
+        {
+          "name": "Overused Grotesk Extra Bold Italic · latin",
+          "weight": 800,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/overused-grotesk@5.2.1/latin-800-italic.ttf"
+          }
+        },
+        {
+          "name": "Overused Grotesk Black · latin",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/overused-grotesk@5.2.1/latin-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Overused Grotesk Black Italic · latin",
+          "weight": 900,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/overused-grotesk@5.2.1/latin-900-italic.ttf"
           }
         }
       ],
@@ -14894,6 +16483,119 @@
       "languages": [],
       "sample_text": "The quick brown fox jumps over the lazy dog"
     },
+    "runic-lcd": {
+      "name": "Runic LCD",
+      "family": "Runic LCD",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Monospace"
+      ],
+      "tags": [
+        "monospace"
+      ],
+      "popularity": 50,
+      "last_modified": "2026-12-11",
+      "metadata_url": "https://fontsource.org/fonts/runic-lcd",
+      "source_url": "https://fontsource.org/fonts/runic-lcd",
+      "variants": [
+        {
+          "name": "Runic LCD Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/runic-lcd@5.2.1/latin-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Runic LCD Regular · other",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/runic-lcd@5.2.1/runic-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Runic LCD Regular Italic · latin",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/runic-lcd@5.2.1/latin-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Runic LCD Regular Italic · other",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/runic-lcd@5.2.1/runic-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Runic LCD Bold · latin",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/runic-lcd@5.2.1/latin-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Runic LCD Bold · other",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/runic-lcd@5.2.1/runic-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Runic LCD Bold Italic · latin",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/runic-lcd@5.2.1/latin-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Runic LCD Bold Italic · other",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/runic-lcd@5.2.1/runic-700-italic.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
     "saguna-mono": {
       "name": "Saguna Mono",
       "family": "Saguna Mono",
@@ -15000,6 +16702,53 @@
           ],
           "files": {
             "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/saguna-mono@5.2.2/latin-700-italic.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "server-mono": {
+      "name": "Server Mono",
+      "family": "Server Mono",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Monospace"
+      ],
+      "tags": [
+        "monospace"
+      ],
+      "popularity": 50,
+      "last_modified": "2025-07-13",
+      "metadata_url": "https://fontsource.org/fonts/server-mono",
+      "source_url": "https://fontsource.org/fonts/server-mono",
+      "variants": [
+        {
+          "name": "Server Mono Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/server-mono@5.2.1/latin-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Server Mono Regular Italic · latin",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/server-mono@5.2.1/latin-400-italic.ttf"
           }
         }
       ],
@@ -16875,6 +18624,78 @@
           ],
           "files": {
             "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/win95fa@5.3.1/latin-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "xiaolai": {
+      "name": "Xiaolai",
+      "family": "Xiaolai",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Handwriting"
+      ],
+      "tags": [
+        "handwriting"
+      ],
+      "popularity": 50,
+      "last_modified": "2025-09-10",
+      "metadata_url": "https://fontsource.org/fonts/xiaolai",
+      "source_url": "https://fontsource.org/fonts/xiaolai",
+      "variants": [
+        {
+          "name": "Xiaolai Regular · chinese-simplified",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "chinese-simplified"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/xiaolai@5.2.1/chinese-simplified-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "xiaolai-mono": {
+      "name": "Xiaolai Mono",
+      "family": "Xiaolai Mono",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "5.2.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Monospace"
+      ],
+      "tags": [
+        "monospace"
+      ],
+      "popularity": 50,
+      "last_modified": "2025-09-10",
+      "metadata_url": "https://fontsource.org/fonts/xiaolai-mono",
+      "source_url": "https://fontsource.org/fonts/xiaolai-mono",
+      "variants": [
+        {
+          "name": "Xiaolai Mono Regular · chinese-simplified",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "chinese-simplified"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/xiaolai-mono@5.2.1/chinese-simplified-400-normal.ttf"
           }
         }
       ],
