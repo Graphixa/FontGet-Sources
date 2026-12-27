@@ -5,8 +5,8 @@
     "url": "https://fontsource.org",
     "api_endpoint": "https://api.fontsource.org/v1/fonts?type=other",
     "version": "1.0",
-    "last_updated": "2026-12-26T09:59:50.802316Z",
-    "total_fonts": 332
+    "last_updated": "2026-12-27T10:21:40.715062Z",
+    "total_fonts": 345
   },
   "fonts": {
     "0xproto": {
@@ -1130,7 +1130,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -1139,7 +1139,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-27",
       "metadata_url": "https://fontsource.org/fonts/allo",
       "source_url": "https://fontsource.org/fonts/allo",
       "variants": [
@@ -2135,6 +2135,383 @@
       "languages": [],
       "sample_text": "The quick brown fox jumps over the lazy dog"
     },
+    "arima-madurai": {
+      "name": "Arima Madurai",
+      "family": "Arima Madurai",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "6.0.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Display"
+      ],
+      "tags": [
+        "display"
+      ],
+      "popularity": 50,
+      "last_modified": "2022-05-23",
+      "metadata_url": "https://fontsource.org/fonts/arima-madurai",
+      "source_url": "https://fontsource.org/fonts/arima-madurai",
+      "variants": [
+        {
+          "name": "Arima Madurai Thin · latin",
+          "weight": 100,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/latin-100-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Thin · latin-ext",
+          "weight": 100,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/latin-ext-100-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Thin · other",
+          "weight": 100,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/tamil-100-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Thin · vietnamese",
+          "weight": 100,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/vietnamese-100-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Extra Light · latin",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/latin-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Extra Light · latin-ext",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/latin-ext-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Extra Light · other",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/tamil-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Extra Light · vietnamese",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/vietnamese-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Light · latin",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/latin-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Light · latin-ext",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/latin-ext-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Light · other",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/tamil-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Light · vietnamese",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/vietnamese-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/latin-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Regular · latin-ext",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/latin-ext-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Regular · other",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/tamil-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Regular · vietnamese",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/vietnamese-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Medium · latin",
+          "weight": 500,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/latin-500-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Medium · latin-ext",
+          "weight": 500,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/latin-ext-500-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Medium · other",
+          "weight": 500,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/tamil-500-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Medium · vietnamese",
+          "weight": 500,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/vietnamese-500-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Bold · latin",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/latin-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Bold · latin-ext",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/latin-ext-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Bold · other",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/tamil-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Bold · vietnamese",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/vietnamese-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Extra Bold · latin",
+          "weight": 800,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/latin-800-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Extra Bold · latin-ext",
+          "weight": 800,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/latin-ext-800-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Extra Bold · other",
+          "weight": 800,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/tamil-800-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Extra Bold · vietnamese",
+          "weight": 800,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/vietnamese-800-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Black · latin",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/latin-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Black · latin-ext",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/latin-ext-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Black · other",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/tamil-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Arima Madurai Black · vietnamese",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/arima-madurai@5.3.1/vietnamese-900-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
     "backout": {
       "name": "BackOut",
       "family": "BackOut",
@@ -2362,6 +2739,114 @@
       "languages": [],
       "sample_text": "The quick brown fox jumps over the lazy dog"
     },
+    "bbh-sans-bartle": {
+      "name": "BBH Sans Bartle",
+      "family": "BBH Sans Bartle",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "6.0.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Sans Serif"
+      ],
+      "tags": [
+        "sans-serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2025-09-25",
+      "metadata_url": "https://fontsource.org/fonts/bbh-sans-bartle",
+      "source_url": "https://fontsource.org/fonts/bbh-sans-bartle",
+      "variants": [
+        {
+          "name": "BBH Sans Bartle Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/bbh-sans-bartle@5.3.1/latin-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "bbh-sans-bogle": {
+      "name": "BBH Sans Bogle",
+      "family": "BBH Sans Bogle",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "6.0.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Sans Serif"
+      ],
+      "tags": [
+        "sans-serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2025-09-25",
+      "metadata_url": "https://fontsource.org/fonts/bbh-sans-bogle",
+      "source_url": "https://fontsource.org/fonts/bbh-sans-bogle",
+      "variants": [
+        {
+          "name": "BBH Sans Bogle Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/bbh-sans-bogle@5.3.1/latin-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "bbh-sans-hegarty": {
+      "name": "BBH Sans Hegarty",
+      "family": "BBH Sans Hegarty",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "6.0.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Sans Serif"
+      ],
+      "tags": [
+        "sans-serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2025-09-25",
+      "metadata_url": "https://fontsource.org/fonts/bbh-sans-hegarty",
+      "source_url": "https://fontsource.org/fonts/bbh-sans-hegarty",
+      "variants": [
+        {
+          "name": "BBH Sans Hegarty Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/bbh-sans-hegarty@5.3.1/latin-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
     "bit-bit": {
       "name": "Bit Bit",
       "family": "Bit Bit",
@@ -2391,6 +2876,119 @@
           ],
           "files": {
             "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/bit-bit@5.2.1/korean-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "bj-cree": {
+      "name": "BJ Cree",
+      "family": "BJ Cree",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "6.0.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Serif"
+      ],
+      "tags": [
+        "serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2026-03-27",
+      "metadata_url": "https://fontsource.org/fonts/bj-cree",
+      "source_url": "https://fontsource.org/fonts/bj-cree",
+      "variants": [
+        {
+          "name": "BJ Cree Regular · other",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/bj-cree@5.3.1/canadian-aboriginal-400-normal.ttf"
+          }
+        },
+        {
+          "name": "BJ Cree Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/bj-cree@5.3.1/latin-400-normal.ttf"
+          }
+        },
+        {
+          "name": "BJ Cree Medium · other",
+          "weight": 500,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/bj-cree@5.3.1/canadian-aboriginal-500-normal.ttf"
+          }
+        },
+        {
+          "name": "BJ Cree Medium · latin",
+          "weight": 500,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/bj-cree@5.3.1/latin-500-normal.ttf"
+          }
+        },
+        {
+          "name": "BJ Cree Semi Bold · other",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/bj-cree@5.3.1/canadian-aboriginal-600-normal.ttf"
+          }
+        },
+        {
+          "name": "BJ Cree Semi Bold · latin",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/bj-cree@5.3.1/latin-600-normal.ttf"
+          }
+        },
+        {
+          "name": "BJ Cree Bold · other",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/bj-cree@5.3.1/canadian-aboriginal-700-normal.ttf"
+          }
+        },
+        {
+          "name": "BJ Cree Bold · latin",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/bj-cree@5.3.1/latin-700-normal.ttf"
           }
         }
       ],
@@ -3719,6 +4317,53 @@
           ],
           "files": {
             "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/cmu-typewriter-text-variable-width@5.2.2/latin-500-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "coda-caption": {
+      "name": "Coda Caption",
+      "family": "Coda Caption",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "6.0.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Sans Serif"
+      ],
+      "tags": [
+        "sans-serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2022-05-23",
+      "metadata_url": "https://fontsource.org/fonts/coda-caption",
+      "source_url": "https://fontsource.org/fonts/coda-caption",
+      "variants": [
+        {
+          "name": "Coda Caption Extra Bold · latin",
+          "weight": 800,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/coda-caption@5.3.1/latin-800-normal.ttf"
+          }
+        },
+        {
+          "name": "Coda Caption Extra Bold · latin-ext",
+          "weight": 800,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/coda-caption@5.3.1/latin-ext-800-normal.ttf"
           }
         }
       ],
@@ -7409,6 +8054,42 @@
       "languages": [],
       "sample_text": "The quick brown fox jumps over the lazy dog"
     },
+    "fredoka-one": {
+      "name": "Fredoka One",
+      "family": "Fredoka One",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "6.0.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Display"
+      ],
+      "tags": [
+        "display"
+      ],
+      "popularity": 50,
+      "last_modified": "2022-05-23",
+      "metadata_url": "https://fontsource.org/fonts/fredoka-one",
+      "source_url": "https://fontsource.org/fonts/fredoka-one",
+      "variants": [
+        {
+          "name": "Fredoka One Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/fredoka-one@5.3.1/latin-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
     "fusion-kai-g": {
       "name": "Fusion Kai G",
       "family": "Fusion Kai G",
@@ -9406,6 +10087,119 @@
           ],
           "files": {
             "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book@5.2.1/latin-700-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "gentium-book-basic": {
+      "name": "Gentium Book Basic",
+      "family": "Gentium Book Basic",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "6.0.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Serif"
+      ],
+      "tags": [
+        "serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2022-05-23",
+      "metadata_url": "https://fontsource.org/fonts/gentium-book-basic",
+      "source_url": "https://fontsource.org/fonts/gentium-book-basic",
+      "variants": [
+        {
+          "name": "Gentium Book Basic Regular Italic · latin",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book-basic@5.3.1/latin-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Gentium Book Basic Regular Italic · latin-ext",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book-basic@5.3.1/latin-ext-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Gentium Book Basic Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book-basic@5.3.1/latin-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Gentium Book Basic Regular · latin-ext",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book-basic@5.3.1/latin-ext-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Gentium Book Basic Bold Italic · latin",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book-basic@5.3.1/latin-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Gentium Book Basic Bold Italic · latin-ext",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book-basic@5.3.1/latin-ext-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Gentium Book Basic Bold · latin",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book-basic@5.3.1/latin-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Gentium Book Basic Bold · latin-ext",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/gentium-book-basic@5.3.1/latin-ext-700-normal.ttf"
           }
         }
       ],
@@ -13110,6 +13904,64 @@
       "languages": [],
       "sample_text": "The quick brown fox jumps over the lazy dog"
     },
+    "kantumruy": {
+      "name": "Kantumruy",
+      "family": "Kantumruy",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "6.0.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Sans Serif"
+      ],
+      "tags": [
+        "sans-serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2022-05-23",
+      "metadata_url": "https://fontsource.org/fonts/kantumruy",
+      "source_url": "https://fontsource.org/fonts/kantumruy",
+      "variants": [
+        {
+          "name": "Kantumruy Light · other",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/kantumruy@5.3.1/khmer-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Kantumruy Regular · other",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/kantumruy@5.3.1/khmer-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Kantumruy Bold · other",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/kantumruy@5.3.1/khmer-700-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
     "kariye": {
       "name": "Kariye",
       "family": "Kariye",
@@ -13313,7 +14165,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -13322,7 +14174,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-14",
+      "last_modified": "2026-12-27",
       "metadata_url": "https://fontsource.org/fonts/kibernetyk-mono",
       "source_url": "https://fontsource.org/fonts/kibernetyk-mono",
       "variants": [
@@ -14861,6 +15713,42 @@
           ],
           "files": {
             "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/medeo-serif@5.2.1/latin-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "merienda-one": {
+      "name": "Merienda One",
+      "family": "Merienda One",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "6.0.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Handwriting"
+      ],
+      "tags": [
+        "handwriting"
+      ],
+      "popularity": 50,
+      "last_modified": "2022-05-23",
+      "metadata_url": "https://fontsource.org/fonts/merienda-one",
+      "source_url": "https://fontsource.org/fonts/merienda-one",
+      "variants": [
+        {
+          "name": "Merienda One Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/merienda-one@5.3.1/latin-400-normal.ttf"
           }
         }
       ],
@@ -17659,6 +18547,42 @@
           ],
           "files": {
             "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/noto-mono@5.3.1/latin-400-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "noto-sans-phags-pa": {
+      "name": "Noto Sans Phags Pa",
+      "family": "Noto Sans Phags Pa",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "6.0.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Sans Serif"
+      ],
+      "tags": [
+        "sans-serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2022-05-24",
+      "metadata_url": "https://fontsource.org/fonts/noto-sans-phags-pa",
+      "source_url": "https://fontsource.org/fonts/noto-sans-phags-pa",
+      "variants": [
+        {
+          "name": "Noto Sans Phags Pa Regular · other",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "other"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/noto-sans-phags-pa@5.3.1/phags-pa-400-normal.ttf"
           }
         }
       ],
@@ -23680,6 +24604,1772 @@
           ],
           "files": {
             "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/solvik@5.2.1/latin-900-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "source-sans-pro": {
+      "name": "Source Sans Pro",
+      "family": "Source Sans Pro",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "6.0.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Sans Serif"
+      ],
+      "tags": [
+        "sans-serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2022-05-23",
+      "metadata_url": "https://fontsource.org/fonts/source-sans-pro",
+      "source_url": "https://fontsource.org/fonts/source-sans-pro",
+      "variants": [
+        {
+          "name": "Source Sans Pro Extra Light Italic · cyrillic",
+          "weight": 200,
+          "style": "italic",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-200-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Extra Light Italic · cyrillic-ext",
+          "weight": 200,
+          "style": "italic",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-ext-200-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Extra Light Italic · greek",
+          "weight": 200,
+          "style": "italic",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-200-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Extra Light Italic · greek-ext",
+          "weight": 200,
+          "style": "italic",
+          "subsets": [
+            "greek-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-ext-200-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Extra Light Italic · latin",
+          "weight": 200,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-200-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Extra Light Italic · latin-ext",
+          "weight": 200,
+          "style": "italic",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-ext-200-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Extra Light Italic · vietnamese",
+          "weight": 200,
+          "style": "italic",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/vietnamese-200-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Extra Light · cyrillic",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Extra Light · cyrillic-ext",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-ext-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Extra Light · greek",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Extra Light · greek-ext",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "greek-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-ext-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Extra Light · latin",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Extra Light · latin-ext",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-ext-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Extra Light · vietnamese",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/vietnamese-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Light Italic · cyrillic",
+          "weight": 300,
+          "style": "italic",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-300-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Light Italic · cyrillic-ext",
+          "weight": 300,
+          "style": "italic",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-ext-300-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Light Italic · greek",
+          "weight": 300,
+          "style": "italic",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-300-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Light Italic · greek-ext",
+          "weight": 300,
+          "style": "italic",
+          "subsets": [
+            "greek-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-ext-300-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Light Italic · latin",
+          "weight": 300,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-300-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Light Italic · latin-ext",
+          "weight": 300,
+          "style": "italic",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-ext-300-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Light Italic · vietnamese",
+          "weight": 300,
+          "style": "italic",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/vietnamese-300-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Light · cyrillic",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Light · cyrillic-ext",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-ext-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Light · greek",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Light · greek-ext",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "greek-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-ext-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Light · latin",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Light · latin-ext",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-ext-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Light · vietnamese",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/vietnamese-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Regular Italic · cyrillic",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Regular Italic · cyrillic-ext",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-ext-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Regular Italic · greek",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Regular Italic · greek-ext",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "greek-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-ext-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Regular Italic · latin",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Regular Italic · latin-ext",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-ext-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Regular Italic · vietnamese",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/vietnamese-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Regular · cyrillic",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Regular · cyrillic-ext",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-ext-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Regular · greek",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Regular · greek-ext",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "greek-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-ext-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Regular · latin-ext",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-ext-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Regular · vietnamese",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/vietnamese-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Semi Bold Italic · cyrillic",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Semi Bold Italic · cyrillic-ext",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-ext-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Semi Bold Italic · greek",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Semi Bold Italic · greek-ext",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "greek-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-ext-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Semi Bold Italic · latin",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Semi Bold Italic · latin-ext",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-ext-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Semi Bold Italic · vietnamese",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/vietnamese-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Semi Bold · cyrillic",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Semi Bold · cyrillic-ext",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-ext-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Semi Bold · greek",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Semi Bold · greek-ext",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "greek-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-ext-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Semi Bold · latin",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Semi Bold · latin-ext",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-ext-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Semi Bold · vietnamese",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/vietnamese-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Bold Italic · cyrillic",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Bold Italic · cyrillic-ext",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-ext-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Bold Italic · greek",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Bold Italic · greek-ext",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "greek-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-ext-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Bold Italic · latin",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Bold Italic · latin-ext",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-ext-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Bold Italic · vietnamese",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/vietnamese-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Bold · cyrillic",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Bold · cyrillic-ext",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-ext-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Bold · greek",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Bold · greek-ext",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "greek-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-ext-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Bold · latin",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Bold · latin-ext",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-ext-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Bold · vietnamese",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/vietnamese-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Black Italic · cyrillic",
+          "weight": 900,
+          "style": "italic",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-900-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Black Italic · cyrillic-ext",
+          "weight": 900,
+          "style": "italic",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-ext-900-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Black Italic · greek",
+          "weight": 900,
+          "style": "italic",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-900-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Black Italic · greek-ext",
+          "weight": 900,
+          "style": "italic",
+          "subsets": [
+            "greek-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-ext-900-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Black Italic · latin",
+          "weight": 900,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-900-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Black Italic · latin-ext",
+          "weight": 900,
+          "style": "italic",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-ext-900-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Black Italic · vietnamese",
+          "weight": 900,
+          "style": "italic",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/vietnamese-900-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Black · cyrillic",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Black · cyrillic-ext",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/cyrillic-ext-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Black · greek",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Black · greek-ext",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "greek-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/greek-ext-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Black · latin",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Black · latin-ext",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/latin-ext-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Sans Pro Black · vietnamese",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-sans-pro@5.3.1/vietnamese-900-normal.ttf"
+          }
+        }
+      ],
+      "unicode_ranges": [],
+      "languages": [],
+      "sample_text": "The quick brown fox jumps over the lazy dog"
+    },
+    "source-serif-pro": {
+      "name": "Source Serif Pro",
+      "family": "Source Serif Pro",
+      "license": "OFL-1.1",
+      "license_url": "https://opensource.org/licenses/OFL-1.1",
+      "designer": "",
+      "foundry": "Fontsource",
+      "version": "6.0.1",
+      "description": "Open source font from Fontsource",
+      "categories": [
+        "Serif"
+      ],
+      "tags": [
+        "serif"
+      ],
+      "popularity": 50,
+      "last_modified": "2022-05-23",
+      "metadata_url": "https://fontsource.org/fonts/source-serif-pro",
+      "source_url": "https://fontsource.org/fonts/source-serif-pro",
+      "variants": [
+        {
+          "name": "Source Serif Pro Extra Light Italic · cyrillic",
+          "weight": 200,
+          "style": "italic",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-200-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Extra Light Italic · cyrillic-ext",
+          "weight": 200,
+          "style": "italic",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-ext-200-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Extra Light Italic · greek",
+          "weight": 200,
+          "style": "italic",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/greek-200-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Extra Light Italic · latin",
+          "weight": 200,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-200-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Extra Light Italic · latin-ext",
+          "weight": 200,
+          "style": "italic",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-ext-200-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Extra Light Italic · vietnamese",
+          "weight": 200,
+          "style": "italic",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/vietnamese-200-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Extra Light · cyrillic",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Extra Light · cyrillic-ext",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-ext-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Extra Light · greek",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/greek-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Extra Light · latin",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Extra Light · latin-ext",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-ext-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Extra Light · vietnamese",
+          "weight": 200,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/vietnamese-200-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Light Italic · cyrillic",
+          "weight": 300,
+          "style": "italic",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-300-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Light Italic · cyrillic-ext",
+          "weight": 300,
+          "style": "italic",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-ext-300-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Light Italic · greek",
+          "weight": 300,
+          "style": "italic",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/greek-300-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Light Italic · latin",
+          "weight": 300,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-300-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Light Italic · latin-ext",
+          "weight": 300,
+          "style": "italic",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-ext-300-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Light Italic · vietnamese",
+          "weight": 300,
+          "style": "italic",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/vietnamese-300-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Light · cyrillic",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Light · cyrillic-ext",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-ext-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Light · greek",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/greek-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Light · latin",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Light · latin-ext",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-ext-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Light · vietnamese",
+          "weight": 300,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/vietnamese-300-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Regular Italic · cyrillic",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Regular Italic · cyrillic-ext",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-ext-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Regular Italic · greek",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/greek-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Regular Italic · latin",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Regular Italic · latin-ext",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-ext-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Regular Italic · vietnamese",
+          "weight": 400,
+          "style": "italic",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/vietnamese-400-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Regular · cyrillic",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Regular · cyrillic-ext",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-ext-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Regular · greek",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/greek-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Regular · latin",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Regular · latin-ext",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-ext-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Regular · vietnamese",
+          "weight": 400,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/vietnamese-400-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Semi Bold Italic · cyrillic",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Semi Bold Italic · cyrillic-ext",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-ext-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Semi Bold Italic · greek",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/greek-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Semi Bold Italic · latin",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Semi Bold Italic · latin-ext",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-ext-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Semi Bold Italic · vietnamese",
+          "weight": 600,
+          "style": "italic",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/vietnamese-600-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Semi Bold · cyrillic",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Semi Bold · cyrillic-ext",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-ext-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Semi Bold · greek",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/greek-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Semi Bold · latin",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Semi Bold · latin-ext",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-ext-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Semi Bold · vietnamese",
+          "weight": 600,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/vietnamese-600-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Bold Italic · cyrillic",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Bold Italic · cyrillic-ext",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-ext-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Bold Italic · greek",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/greek-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Bold Italic · latin",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Bold Italic · latin-ext",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-ext-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Bold Italic · vietnamese",
+          "weight": 700,
+          "style": "italic",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/vietnamese-700-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Bold · cyrillic",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Bold · cyrillic-ext",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-ext-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Bold · greek",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/greek-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Bold · latin",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Bold · latin-ext",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-ext-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Bold · vietnamese",
+          "weight": 700,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/vietnamese-700-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Black Italic · cyrillic",
+          "weight": 900,
+          "style": "italic",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-900-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Black Italic · cyrillic-ext",
+          "weight": 900,
+          "style": "italic",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-ext-900-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Black Italic · greek",
+          "weight": 900,
+          "style": "italic",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/greek-900-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Black Italic · latin",
+          "weight": 900,
+          "style": "italic",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-900-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Black Italic · latin-ext",
+          "weight": 900,
+          "style": "italic",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-ext-900-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Black Italic · vietnamese",
+          "weight": 900,
+          "style": "italic",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/vietnamese-900-italic.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Black · cyrillic",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "cyrillic"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Black · cyrillic-ext",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "cyrillic-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/cyrillic-ext-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Black · greek",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "greek"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/greek-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Black · latin",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "latin"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Black · latin-ext",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "latin-ext"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/latin-ext-900-normal.ttf"
+          }
+        },
+        {
+          "name": "Source Serif Pro Black · vietnamese",
+          "weight": 900,
+          "style": "normal",
+          "subsets": [
+            "vietnamese"
+          ],
+          "files": {
+            "ttf": "https://cdn.jsdelivr.net/fontsource/fonts/source-serif-pro@5.3.1/vietnamese-900-normal.ttf"
           }
         }
       ],
