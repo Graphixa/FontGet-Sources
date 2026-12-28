@@ -5,7 +5,7 @@
     "url": "https://fontsource.org",
     "api_endpoint": "https://api.fontsource.org/v1/fonts?type=other",
     "version": "1.0",
-    "last_updated": "2026-12-27T10:21:40.715062Z",
+    "last_updated": "2026-12-28T11:35:47.037778Z",
     "total_fonts": 345
   },
   "fonts": {
@@ -2746,7 +2746,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.1",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -2782,7 +2782,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.1",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -2818,7 +2818,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.1",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -18561,7 +18561,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.1",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -24618,7 +24618,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.1",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
