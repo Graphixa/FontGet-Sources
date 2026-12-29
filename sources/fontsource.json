@@ -5,7 +5,7 @@
     "url": "https://fontsource.org",
     "api_endpoint": "https://api.fontsource.org/v1/fonts?type=other",
     "version": "1.0",
-    "last_updated": "2026-12-28T11:35:47.037778Z",
+    "last_updated": "2026-12-29T11:03:51.176760Z",
     "total_fonts": 345
   },
   "fonts": {
@@ -85,7 +85,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -94,7 +94,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-14",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/aaram",
       "source_url": "https://fontsource.org/fonts/aaram",
       "variants": [
@@ -628,7 +628,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -637,7 +637,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/agave",
       "source_url": "https://fontsource.org/fonts/agave",
       "variants": [
@@ -1130,7 +1130,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.1",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -1139,7 +1139,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/allo",
       "source_url": "https://fontsource.org/fonts/allo",
       "variants": [
@@ -2627,7 +2627,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Handwriting"
@@ -2636,7 +2636,7 @@
         "handwriting"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/baocanmou-huiting",
       "source_url": "https://fontsource.org/fonts/baocanmou-huiting",
       "variants": [
@@ -3003,7 +3003,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -3012,7 +3012,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/blackout-midnight",
       "source_url": "https://fontsource.org/fonts/blackout-midnight",
       "variants": [
@@ -3039,7 +3039,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -3048,7 +3048,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/blackout-sunrise",
       "source_url": "https://fontsource.org/fonts/blackout-sunrise",
       "variants": [
@@ -3075,7 +3075,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -3084,7 +3084,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/blackout-two-am",
       "source_url": "https://fontsource.org/fonts/blackout-two-am",
       "variants": [
@@ -3302,7 +3302,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Serif"
@@ -3311,7 +3311,7 @@
         "serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/charis",
       "source_url": "https://fontsource.org/fonts/charis",
       "variants": [
@@ -3415,7 +3415,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Serif"
@@ -3424,7 +3424,7 @@
         "serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/cheltenham-classic",
       "source_url": "https://fontsource.org/fonts/cheltenham-classic",
       "variants": [
@@ -3506,7 +3506,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -3515,7 +3515,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/chunk-five",
       "source_url": "https://fontsource.org/fonts/chunk-five",
       "variants": [
@@ -4378,7 +4378,7 @@
       "license_url": "https://opensource.org/licenses/MIT",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -4387,7 +4387,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/comic-mono",
       "source_url": "https://fontsource.org/fonts/comic-mono",
       "variants": [
@@ -4425,7 +4425,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -4434,7 +4434,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/commit-mono",
       "source_url": "https://fontsource.org/fonts/commit-mono",
       "variants": [
@@ -5012,7 +5012,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -5021,7 +5021,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/d2coding",
       "source_url": "https://fontsource.org/fonts/d2coding",
       "variants": [
@@ -5059,7 +5059,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -5068,7 +5068,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/d2coding-ligature",
       "source_url": "https://fontsource.org/fonts/d2coding-ligature",
       "variants": [
@@ -5283,7 +5283,7 @@
       "license_url": "https://opensource.org/licenses/Bitstream-Vera",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Decorative"
@@ -5292,7 +5292,7 @@
         "other"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dejavu-math",
       "source_url": "https://fontsource.org/fonts/dejavu-math",
       "variants": [
@@ -5319,7 +5319,7 @@
       "license_url": "https://opensource.org/licenses/Bitstream-Vera",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -5328,7 +5328,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dejavu-mono",
       "source_url": "https://fontsource.org/fonts/dejavu-mono",
       "variants": [
@@ -5388,7 +5388,7 @@
       "license_url": "https://opensource.org/licenses/Bitstream-Vera",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -5397,7 +5397,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dejavu-sans",
       "source_url": "https://fontsource.org/fonts/dejavu-sans",
       "variants": [
@@ -5457,7 +5457,7 @@
       "license_url": "https://opensource.org/licenses/Bitstream-Vera",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Serif"
@@ -5466,7 +5466,7 @@
         "serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dejavu-serif",
       "source_url": "https://fontsource.org/fonts/dejavu-serif",
       "variants": [
@@ -5526,7 +5526,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -5535,7 +5535,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/departure-mono",
       "source_url": "https://fontsource.org/fonts/departure-mono",
       "variants": [
@@ -5598,7 +5598,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -5607,7 +5607,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-15",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dhivehi-muraka",
       "source_url": "https://fontsource.org/fonts/dhivehi-muraka",
       "variants": [
@@ -5634,7 +5634,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -5643,7 +5643,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dindot",
       "source_url": "https://fontsource.org/fonts/dindot",
       "variants": [
@@ -5747,7 +5747,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -5756,7 +5756,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dinish",
       "source_url": "https://fontsource.org/fonts/dinish",
       "variants": [
@@ -5926,7 +5926,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -5935,7 +5935,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dinish-condensed",
       "source_url": "https://fontsource.org/fonts/dinish-condensed",
       "variants": [
@@ -6105,7 +6105,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -6114,7 +6114,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dinish-expanded",
       "source_url": "https://fontsource.org/fonts/dinish-expanded",
       "variants": [
@@ -6284,7 +6284,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -6293,7 +6293,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-15",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dotmatrix-code",
       "source_url": "https://fontsource.org/fonts/dotmatrix-code",
       "variants": [
@@ -6353,7 +6353,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -6362,7 +6362,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-15",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dotmatrix-mono",
       "source_url": "https://fontsource.org/fonts/dotmatrix-mono",
       "variants": [
@@ -6422,7 +6422,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -6431,7 +6431,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-15",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dotmatrix-sans",
       "source_url": "https://fontsource.org/fonts/dotmatrix-sans",
       "variants": [
@@ -6491,7 +6491,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Serif"
@@ -6500,7 +6500,7 @@
         "serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/doulos-sil",
       "source_url": "https://fontsource.org/fonts/doulos-sil",
       "variants": [
@@ -6527,7 +6527,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Decorative"
@@ -6536,7 +6536,7 @@
         "other"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dseg-weather",
       "source_url": "https://fontsource.org/fonts/dseg-weather",
       "variants": [
@@ -6563,7 +6563,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -6572,7 +6572,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dseg14-classic",
       "source_url": "https://fontsource.org/fonts/dseg14-classic",
       "variants": [
@@ -6654,7 +6654,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -6663,7 +6663,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dseg14-classic-mini",
       "source_url": "https://fontsource.org/fonts/dseg14-classic-mini",
       "variants": [
@@ -6745,7 +6745,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -6754,7 +6754,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dseg14-modern",
       "source_url": "https://fontsource.org/fonts/dseg14-modern",
       "variants": [
@@ -6836,7 +6836,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -6845,7 +6845,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dseg14-modern-mini",
       "source_url": "https://fontsource.org/fonts/dseg14-modern-mini",
       "variants": [
@@ -6927,7 +6927,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -6936,7 +6936,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dseg7-classic",
       "source_url": "https://fontsource.org/fonts/dseg7-classic",
       "variants": [
@@ -7018,7 +7018,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -7027,7 +7027,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dseg7-classic-mini",
       "source_url": "https://fontsource.org/fonts/dseg7-classic-mini",
       "variants": [
@@ -7109,7 +7109,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -7118,7 +7118,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dseg7-modern",
       "source_url": "https://fontsource.org/fonts/dseg7-modern",
       "variants": [
@@ -7200,7 +7200,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -7209,7 +7209,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dseg7-modern-mini",
       "source_url": "https://fontsource.org/fonts/dseg7-modern-mini",
       "variants": [
@@ -7291,7 +7291,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -7300,7 +7300,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dseg7-segg-chan",
       "source_url": "https://fontsource.org/fonts/dseg7-segg-chan",
       "variants": [
@@ -7327,7 +7327,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -7336,7 +7336,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/dseg7-segg-chan-mini",
       "source_url": "https://fontsource.org/fonts/dseg7-segg-chan-mini",
       "variants": [
@@ -7989,7 +7989,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -7998,7 +7998,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-15",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fjellrune",
       "source_url": "https://fontsource.org/fonts/fjellrune",
       "variants": [
@@ -8025,7 +8025,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8034,7 +8034,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-15",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fluma",
       "source_url": "https://fontsource.org/fonts/fluma",
       "variants": [
@@ -8205,7 +8205,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8214,7 +8214,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-10px-monospaced-jp",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-10px-monospaced-jp",
       "variants": [
@@ -8241,7 +8241,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8250,7 +8250,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-10px-monospaced-kr",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-10px-monospaced-kr",
       "variants": [
@@ -8277,7 +8277,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8286,7 +8286,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-10px-monospaced-sc",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-10px-monospaced-sc",
       "variants": [
@@ -8313,7 +8313,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8322,7 +8322,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-10px-monospaced-tc",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-10px-monospaced-tc",
       "variants": [
@@ -8349,7 +8349,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8358,7 +8358,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-10px-proportional-jp",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-10px-proportional-jp",
       "variants": [
@@ -8385,7 +8385,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8394,7 +8394,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-10px-proportional-kr",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-10px-proportional-kr",
       "variants": [
@@ -8421,7 +8421,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8430,7 +8430,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-10px-proportional-sc",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-10px-proportional-sc",
       "variants": [
@@ -8457,7 +8457,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8466,7 +8466,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-10px-proportional-tc",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-10px-proportional-tc",
       "variants": [
@@ -8493,7 +8493,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8502,7 +8502,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-12px-monospaced-jp",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-12px-monospaced-jp",
       "variants": [
@@ -8529,7 +8529,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8538,7 +8538,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-12px-monospaced-kr",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-12px-monospaced-kr",
       "variants": [
@@ -8565,7 +8565,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8574,7 +8574,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-12px-monospaced-sc",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-12px-monospaced-sc",
       "variants": [
@@ -8601,7 +8601,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8610,7 +8610,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-12px-monospaced-tc",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-12px-monospaced-tc",
       "variants": [
@@ -8637,7 +8637,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8646,7 +8646,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-12px-proportional-jp",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-12px-proportional-jp",
       "variants": [
@@ -8673,7 +8673,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8682,7 +8682,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-12px-proportional-kr",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-12px-proportional-kr",
       "variants": [
@@ -8709,7 +8709,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8718,7 +8718,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-12px-proportional-sc",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-12px-proportional-sc",
       "variants": [
@@ -8745,7 +8745,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8754,7 +8754,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-12px-proportional-tc",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-12px-proportional-tc",
       "variants": [
@@ -8781,7 +8781,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8790,7 +8790,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-8px-monospaced-jp",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-8px-monospaced-jp",
       "variants": [
@@ -8817,7 +8817,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8826,7 +8826,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-8px-monospaced-kr",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-8px-monospaced-kr",
       "variants": [
@@ -8853,7 +8853,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8862,7 +8862,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-8px-monospaced-sc",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-8px-monospaced-sc",
       "variants": [
@@ -8889,7 +8889,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8898,7 +8898,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-8px-monospaced-tc",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-8px-monospaced-tc",
       "variants": [
@@ -8925,7 +8925,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8934,7 +8934,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-8px-proportional-jp",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-8px-proportional-jp",
       "variants": [
@@ -8961,7 +8961,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -8970,7 +8970,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-8px-proportional-kr",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-8px-proportional-kr",
       "variants": [
@@ -8997,7 +8997,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -9006,7 +9006,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-8px-proportional-sc",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-8px-proportional-sc",
       "variants": [
@@ -9033,7 +9033,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -9042,7 +9042,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/fusion-pixel-8px-proportional-tc",
       "source_url": "https://fontsource.org/fonts/fusion-pixel-8px-proportional-tc",
       "variants": [
@@ -9467,7 +9467,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -9476,7 +9476,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-30",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/geist-sans",
       "source_url": "https://fontsource.org/fonts/geist-sans",
       "variants": [
@@ -9853,7 +9853,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Serif"
@@ -9862,7 +9862,7 @@
         "serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/gentium",
       "source_url": "https://fontsource.org/fonts/gentium",
       "variants": [
@@ -9988,7 +9988,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Serif"
@@ -9997,7 +9997,7 @@
         "serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/gentium-book",
       "source_url": "https://fontsource.org/fonts/gentium-book",
       "variants": [
@@ -10283,7 +10283,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -10292,7 +10292,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/goeist",
       "source_url": "https://fontsource.org/fonts/goeist",
       "variants": [
@@ -10506,7 +10506,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -10515,7 +10515,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/goeist-mono",
       "source_url": "https://fontsource.org/fonts/goeist-mono",
       "variants": [
@@ -10944,7 +10944,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -10953,7 +10953,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/hauora-sans",
       "source_url": "https://fontsource.org/fonts/hauora-sans",
       "variants": [
@@ -11493,7 +11493,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Serif"
@@ -11502,7 +11502,7 @@
         "serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/ibm-plex-math",
       "source_url": "https://fontsource.org/fonts/ibm-plex-math",
       "variants": [
@@ -11529,7 +11529,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -11538,7 +11538,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/ibm-plex-sans-sc",
       "source_url": "https://fontsource.org/fonts/ibm-plex-sans-sc",
       "variants": [
@@ -11631,7 +11631,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -11640,7 +11640,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/ibm-plex-sans-tc",
       "source_url": "https://fontsource.org/fonts/ibm-plex-sans-tc",
       "variants": [
@@ -11946,7 +11946,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -11955,7 +11955,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/iosevka",
       "source_url": "https://fontsource.org/fonts/iosevka",
       "variants": [
@@ -12169,7 +12169,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -12178,7 +12178,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/iosevka-aile",
       "source_url": "https://fontsource.org/fonts/iosevka-aile",
       "variants": [
@@ -12392,7 +12392,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -12401,7 +12401,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/iosevka-curly",
       "source_url": "https://fontsource.org/fonts/iosevka-curly",
       "variants": [
@@ -12615,7 +12615,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -12624,7 +12624,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/iosevka-curly-slab",
       "source_url": "https://fontsource.org/fonts/iosevka-curly-slab",
       "variants": [
@@ -12838,7 +12838,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Serif"
@@ -12847,7 +12847,7 @@
         "serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/iosevka-etoile",
       "source_url": "https://fontsource.org/fonts/iosevka-etoile",
       "variants": [
@@ -13061,7 +13061,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -13070,7 +13070,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/ioskeley-mono",
       "source_url": "https://fontsource.org/fonts/ioskeley-mono",
       "variants": [
@@ -13284,7 +13284,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -13293,7 +13293,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-15",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/jharokha",
       "source_url": "https://fontsource.org/fonts/jharokha",
       "variants": [
@@ -13342,7 +13342,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -13351,7 +13351,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/juliamono",
       "source_url": "https://fontsource.org/fonts/juliamono",
       "variants": [
@@ -13521,7 +13521,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -13530,7 +13530,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/junction",
       "source_url": "https://fontsource.org/fonts/junction",
       "variants": [
@@ -14063,7 +14063,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -14072,7 +14072,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-15",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/kecal",
       "source_url": "https://fontsource.org/fonts/kecal",
       "variants": [
@@ -14165,7 +14165,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.1",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -14174,7 +14174,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/kibernetyk-mono",
       "source_url": "https://fontsource.org/fonts/kibernetyk-mono",
       "variants": [
@@ -14427,7 +14427,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -14436,7 +14436,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-15",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/lavasciuga",
       "source_url": "https://fontsource.org/fonts/lavasciuga",
       "variants": [
@@ -14463,7 +14463,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -14472,7 +14472,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/league-mono",
       "source_url": "https://fontsource.org/fonts/league-mono",
       "variants": [
@@ -14769,7 +14769,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -14778,7 +14778,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/line-seed-sans",
       "source_url": "https://fontsource.org/fonts/line-seed-sans",
       "variants": [
@@ -14838,7 +14838,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -14847,7 +14847,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/line-seed-sans-kr",
       "source_url": "https://fontsource.org/fonts/line-seed-sans-kr",
       "variants": [
@@ -14885,7 +14885,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -14894,7 +14894,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/line-seed-sans-th",
       "source_url": "https://fontsource.org/fonts/line-seed-sans-th",
       "variants": [
@@ -14954,7 +14954,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -14963,7 +14963,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/line-seed-tw",
       "source_url": "https://fontsource.org/fonts/line-seed-tw",
       "variants": [
@@ -15114,7 +15114,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -15123,7 +15123,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-15",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/loci",
       "source_url": "https://fontsource.org/fonts/loci",
       "variants": [
@@ -15208,7 +15208,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -15217,7 +15217,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/maple-mono",
       "source_url": "https://fontsource.org/fonts/maple-mono",
       "variants": [
@@ -15409,7 +15409,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -15418,7 +15418,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/margazhi",
       "source_url": "https://fontsource.org/fonts/margazhi",
       "variants": [
@@ -15691,7 +15691,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Serif"
@@ -15700,7 +15700,7 @@
         "serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/medeo-serif",
       "source_url": "https://fontsource.org/fonts/medeo-serif",
       "variants": [
@@ -16268,7 +16268,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -16277,7 +16277,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/monaspace-argon",
       "source_url": "https://fontsource.org/fonts/monaspace-argon",
       "variants": [
@@ -16447,7 +16447,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -16456,7 +16456,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/monaspace-krypton",
       "source_url": "https://fontsource.org/fonts/monaspace-krypton",
       "variants": [
@@ -16626,7 +16626,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -16635,7 +16635,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/monaspace-neon",
       "source_url": "https://fontsource.org/fonts/monaspace-neon",
       "variants": [
@@ -16805,7 +16805,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Handwriting"
@@ -16814,7 +16814,7 @@
         "handwriting"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/monaspace-radon",
       "source_url": "https://fontsource.org/fonts/monaspace-radon",
       "variants": [
@@ -16984,7 +16984,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -16993,7 +16993,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/monaspace-xenon",
       "source_url": "https://fontsource.org/fonts/monaspace-xenon",
       "variants": [
@@ -17320,7 +17320,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -17329,7 +17329,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/mononoki",
       "source_url": "https://fontsource.org/fonts/mononoki",
       "variants": [
@@ -17389,7 +17389,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -17398,7 +17398,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-07",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/monostain",
       "source_url": "https://fontsource.org/fonts/monostain",
       "variants": [
@@ -18111,7 +18111,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Handwriting"
@@ -18120,7 +18120,7 @@
         "handwriting"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-14",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/neythal",
       "source_url": "https://fontsource.org/fonts/neythal",
       "variants": [
@@ -18955,7 +18955,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -18964,7 +18964,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/obvia-pixel-circle",
       "source_url": "https://fontsource.org/fonts/obvia-pixel-circle",
       "variants": [
@@ -18991,7 +18991,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -19000,7 +19000,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/obvia-pixel-grid",
       "source_url": "https://fontsource.org/fonts/obvia-pixel-grid",
       "variants": [
@@ -19027,7 +19027,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -19036,7 +19036,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/obvia-pixel-line",
       "source_url": "https://fontsource.org/fonts/obvia-pixel-line",
       "variants": [
@@ -19063,7 +19063,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -19072,7 +19072,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/obvia-pixel-square",
       "source_url": "https://fontsource.org/fonts/obvia-pixel-square",
       "variants": [
@@ -19099,7 +19099,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -19108,7 +19108,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/obvia-pixel-triangle",
       "source_url": "https://fontsource.org/fonts/obvia-pixel-triangle",
       "variants": [
@@ -20119,7 +20119,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -20128,7 +20128,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/ostrich-sans",
       "source_url": "https://fontsource.org/fonts/ostrich-sans",
       "variants": [
@@ -20188,7 +20188,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -20197,7 +20197,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/overused-grotesk",
       "source_url": "https://fontsource.org/fonts/overused-grotesk",
       "variants": [
@@ -20367,7 +20367,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -20376,7 +20376,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/pandai-junior",
       "source_url": "https://fontsource.org/fonts/pandai-junior",
       "variants": [
@@ -21411,7 +21411,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -21420,7 +21420,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/planetaire-mono-text",
       "source_url": "https://fontsource.org/fonts/planetaire-mono-text",
       "variants": [
@@ -21546,7 +21546,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -21555,7 +21555,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/pocketgull",
       "source_url": "https://fontsource.org/fonts/pocketgull",
       "variants": [
@@ -21637,7 +21637,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -21646,7 +21646,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/pocketgull-inline",
       "source_url": "https://fontsource.org/fonts/pocketgull-inline",
       "variants": [
@@ -21673,7 +21673,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -21682,7 +21682,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/pocketgull-mono",
       "source_url": "https://fontsource.org/fonts/pocketgull-mono",
       "variants": [
@@ -21742,7 +21742,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Serif"
@@ -21751,7 +21751,7 @@
         "serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/pocketgull-slab",
       "source_url": "https://fontsource.org/fonts/pocketgull-slab",
       "variants": [
@@ -21789,7 +21789,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -21798,7 +21798,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/pretendard",
       "source_url": "https://fontsource.org/fonts/pretendard",
       "variants": [
@@ -21913,7 +21913,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -21922,7 +21922,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/pretendard-gov",
       "source_url": "https://fontsource.org/fonts/pretendard-gov",
       "variants": [
@@ -22136,7 +22136,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -22145,7 +22145,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/pretendard-jp",
       "source_url": "https://fontsource.org/fonts/pretendard-jp",
       "variants": [
@@ -22260,7 +22260,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -22269,7 +22269,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/pretendard-std",
       "source_url": "https://fontsource.org/fonts/pretendard-std",
       "variants": [
@@ -22679,7 +22679,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -22688,7 +22688,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/raveo",
       "source_url": "https://fontsource.org/fonts/raveo",
       "variants": [
@@ -23123,7 +23123,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -23132,7 +23132,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-15",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/rondel",
       "source_url": "https://fontsource.org/fonts/rondel",
       "variants": [
@@ -23159,7 +23159,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -23168,7 +23168,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-15",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/rondel-coin",
       "source_url": "https://fontsource.org/fonts/rondel-coin",
       "variants": [
@@ -23195,7 +23195,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -23204,7 +23204,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-15",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/rondel-ring",
       "source_url": "https://fontsource.org/fonts/rondel-ring",
       "variants": [
@@ -23606,7 +23606,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -23615,7 +23615,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/saguna-mono",
       "source_url": "https://fontsource.org/fonts/saguna-mono",
       "variants": [
@@ -23824,7 +23824,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -23833,7 +23833,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-12",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/server-mono",
       "source_url": "https://fontsource.org/fonts/server-mono",
       "variants": [
@@ -23907,7 +23907,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -23916,7 +23916,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/sixrow",
       "source_url": "https://fontsource.org/fonts/sixrow",
       "variants": [
@@ -24108,7 +24108,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -24117,7 +24117,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/sixrow-mono",
       "source_url": "https://fontsource.org/fonts/sixrow-mono",
       "variants": [
@@ -24367,7 +24367,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -24376,7 +24376,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/smiley-sans",
       "source_url": "https://fontsource.org/fonts/smiley-sans",
       "variants": [
@@ -26431,7 +26431,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -26440,7 +26440,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-15",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/sutra-mono",
       "source_url": "https://fontsource.org/fonts/sutra-mono",
       "variants": [
@@ -26929,7 +26929,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -26938,7 +26938,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-14",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/tishte-sans",
       "source_url": "https://fontsource.org/fonts/tishte-sans",
       "variants": [
@@ -27064,7 +27064,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Serif"
@@ -27073,7 +27073,7 @@
         "serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-14",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/tishte-serif",
       "source_url": "https://fontsource.org/fonts/tishte-serif",
       "variants": [
@@ -27911,7 +27911,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Monospace"
@@ -27920,7 +27920,7 @@
         "monospace"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/undefined-medium",
       "source_url": "https://fontsource.org/fonts/undefined-medium",
       "variants": [
@@ -27983,7 +27983,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Display"
@@ -27992,7 +27992,7 @@
         "display"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-15",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/vektra",
       "source_url": "https://fontsource.org/fonts/vektra",
       "variants": [
@@ -28132,7 +28132,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -28141,7 +28141,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/vigil",
       "source_url": "https://fontsource.org/fonts/vigil",
       "variants": [
@@ -28333,7 +28333,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Serif"
@@ -28342,7 +28342,7 @@
         "serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/vigil-serif",
       "source_url": "https://fontsource.org/fonts/vigil-serif",
       "variants": [
@@ -28534,7 +28534,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Handwriting"
@@ -28543,7 +28543,7 @@
         "handwriting"
       ],
       "popularity": 50,
-      "last_modified": "2026-12-06",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/virgil",
       "source_url": "https://fontsource.org/fonts/virgil",
       "variants": [
@@ -28761,7 +28761,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -28770,7 +28770,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/yakuhanjp",
       "source_url": "https://fontsource.org/fonts/yakuhanjp",
       "variants": [
@@ -28863,7 +28863,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -28872,7 +28872,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/yakuhanjps",
       "source_url": "https://fontsource.org/fonts/yakuhanjps",
       "variants": [
@@ -28965,7 +28965,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Serif"
@@ -28974,7 +28974,7 @@
         "serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/yakuhanmp",
       "source_url": "https://fontsource.org/fonts/yakuhanmp",
       "variants": [
@@ -29067,7 +29067,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Serif"
@@ -29076,7 +29076,7 @@
         "serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/yakuhanmps",
       "source_url": "https://fontsource.org/fonts/yakuhanmps",
       "variants": [
@@ -29169,7 +29169,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.2",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -29178,7 +29178,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/yakuhanrp",
       "source_url": "https://fontsource.org/fonts/yakuhanrp",
       "variants": [
@@ -29271,7 +29271,7 @@
       "license_url": "https://opensource.org/licenses/OFL-1.1",
       "designer": "",
       "foundry": "Fontsource",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "Open source font from Fontsource",
       "categories": [
         "Sans Serif"
@@ -29280,7 +29280,7 @@
         "sans-serif"
       ],
       "popularity": 50,
-      "last_modified": "2026-07-27",
+      "last_modified": "2026-12-28",
       "metadata_url": "https://fontsource.org/fonts/yakuhanrps",
       "source_url": "https://fontsource.org/fonts/yakuhanrps",
       "variants": [
